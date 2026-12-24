@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "P7XIP5jsWdWkHCJ1O2Jgj"
+uri = "file://README.md"
+type = "text"
+title = "ReelForge README (English)"

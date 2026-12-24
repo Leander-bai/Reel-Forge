@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "CutFlow",
+    "slug": "cutflow",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cutflow.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "CutFlow needs access to your camera to record video shots for your project.",
+        "NSMicrophoneUsageDescription": "CutFlow needs access to your microphone to record audio with video.",
+        "NSPhotoLibraryUsageDescription": "CutFlow needs access to your photo library to import video clips."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.cutflow.app",
+      "permissions": ["CAMERA", "RECORD_AUDIO", "READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "CutFlow needs access to your camera to record video shots."
+        }
+      ]
+    ]
+  }
+}
